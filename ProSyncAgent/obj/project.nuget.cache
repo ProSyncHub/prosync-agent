@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "dgSpecHash": "ExfV8B9+2vo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\ProSyncAgent.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jaspr\\.nuget\\packages\\engineioclientdotnet\\0.9.22\\engineioclientdotnet.0.9.22.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\engineioclientdotnet.standard\\0.0.6\\engineioclientdotnet.standard.0.0.6.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.3\\microsoft.extensions.dependencyinjection.10.0.3.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.3\\microsoft.extensions.dependencyinjection.abstractions.10.0.3.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\microsoft.extensions.logging\\10.0.3\\microsoft.extensions.logging.10.0.3.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.3\\microsoft.extensions.logging.abstractions.10.0.3.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\microsoft.extensions.options\\10.0.3\\microsoft.extensions.options.10.0.3.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.3\\microsoft.extensions.primitives.10.0.3.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\microsoft.web.webview2\\1.0.3912.50\\microsoft.web.webview2.1.0.3912.50.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\socketioclient\\4.0.3\\socketioclient.4.0.3.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\socketioclient.common\\4.0.0\\socketioclient.common.4.0.0.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\socketioclient.serializer\\4.0.0.1\\socketioclient.serializer.4.0.0.1.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\socketioclientdotnet\\0.9.13\\socketioclientdotnet.0.9.13.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\socketioclientdotnet.standard\\0.0.6\\socketioclientdotnet.standard.0.0.6.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\supersocket.clientengine.core\\0.10.0\\supersocket.clientengine.core.0.10.0.nupkg.sha512",
+    "C:\\Users\\jaspr\\.nuget\\packages\\websocket4net\\0.15.2\\websocket4net.0.15.2.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'EngineIoClientDotNet 0.9.22' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net10.0-windows7.0'. This package may not be fully compatible with your project.",
+      "projectPath": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\ProSyncAgent.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\ProSyncAgent.csproj",
+      "libraryId": "EngineIoClientDotNet",
+      "targetGraphs": [
+        "net10.0-windows"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'SocketIoClientDotNet 0.9.13' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net10.0-windows7.0'. This package may not be fully compatible with your project.",
+      "projectPath": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\ProSyncAgent.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\ProSyncAgent.csproj",
+      "libraryId": "SocketIoClientDotNet",
+      "targetGraphs": [
+        "net10.0-windows"
+      ]
+    }
+  ]
+}

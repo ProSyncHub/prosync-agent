@@ -1,0 +1,326 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\prosyncinfotech.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\prosyncinfotech.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\config\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\config\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\helpers\\appconfighelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\helpers\\appconfighelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\models\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\models\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\trayapplicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\trayapplicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\prosyncagent\\prosyncinfotech.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\prosyncinfotech.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\prosyncinfotech.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\prosyncinfotech.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\prosyncagent.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\prosyncagent.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\config\\browserconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\config\\browserconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\helpers\\browserhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\helpers\\browserhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\helpers\\devicehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\helpers\\devicehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\services\\startupmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\services\\startupmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\statusform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\statusform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\services\\eventlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\services\\eventlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC625368-0D3D-420B-957A-ADA0706DB6FC}|ProSyncAgent\\ProSyncAgent.csproj|C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\prosyncagent\\models\\agentevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BC625368-0D3D-420B-957A-ADA0706DB6FC}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\models\\agentevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC625368-0D3D-420B-957A-ADA0706DB6FC}|ProSyncAgent\\ProSyncAgent.csproj|C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\prosyncagent\\statusform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BC625368-0D3D-420B-957A-ADA0706DB6FC}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\statusform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\statusform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\statusform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|c:\\users\\jaspr\\source\\repos\\prosyncagent\\prosyncagent\\models\\agentevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4651D52-E492-5DC4-2036-3187D4A74C6B}|ProSyncAgent\\ProSyncAgent.csproj|solutionrelative:prosyncagent\\models\\agentevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppConfigHelper.cs",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Helpers\\AppConfigHelper.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\Helpers\\AppConfigHelper.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Helpers\\AppConfigHelper.cs",
+              "RelativeToolTip": "ProSyncAgent\\Helpers\\AppConfigHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T05:52:20.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppConfig.cs",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Models\\AppConfig.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\Models\\AppConfig.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Models\\AppConfig.cs",
+              "RelativeToolTip": "ProSyncAgent\\Models\\AppConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T05:48:39.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Config\\appsettings.json",
+              "RelativeDocumentMoniker": "ProSyncAgent\\Config\\appsettings.json",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Config\\appsettings.json",
+              "RelativeToolTip": "ProSyncAgent\\Config\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T05:38:24.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProsyncInfotech.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\ProsyncInfotech.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\ProsyncInfotech.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\ProsyncInfotech.cs [Design]",
+              "RelativeToolTip": "ProSyncAgent\\ProsyncInfotech.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T08:08:20.816Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProsyncInfotech.cs",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\ProsyncInfotech.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\ProsyncInfotech.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\ProsyncInfotech.cs",
+              "RelativeToolTip": "ProSyncAgent\\ProsyncInfotech.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T07:57:14.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TrayApplicationContext.cs",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\TrayApplicationContext.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\TrayApplicationContext.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\TrayApplicationContext.cs",
+              "RelativeToolTip": "ProSyncAgent\\TrayApplicationContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:53:03.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "browserconfig.json",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Config\\browserconfig.json",
+              "RelativeDocumentMoniker": "ProSyncAgent\\Config\\browserconfig.json",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Config\\browserconfig.json",
+              "RelativeToolTip": "ProSyncAgent\\Config\\browserconfig.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T11:06:13.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StartupManager.cs",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Services\\StartupManager.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\Services\\StartupManager.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Services\\StartupManager.cs",
+              "RelativeToolTip": "ProSyncAgent\\Services\\StartupManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T04:22:36.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Program.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\Program.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Program.cs",
+              "RelativeToolTip": "ProSyncAgent\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAMwB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:53:37.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProsyncInfotech.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\ProsyncInfotech.Designer.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\ProsyncInfotech.Designer.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\ProsyncInfotech.Designer.cs",
+              "RelativeToolTip": "ProSyncAgent\\ProsyncInfotech.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T08:08:15.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BrowserHelper.cs",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Helpers\\BrowserHelper.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\Helpers\\BrowserHelper.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Helpers\\BrowserHelper.cs",
+              "RelativeToolTip": "ProSyncAgent\\Helpers\\BrowserHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T09:48:30.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProSyncAgent.csproj",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\ProSyncAgent.csproj",
+              "RelativeDocumentMoniker": "ProSyncAgent\\ProSyncAgent.csproj",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\ProSyncAgent.csproj",
+              "RelativeToolTip": "ProSyncAgent\\ProSyncAgent.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-21T11:17:00.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DeviceHelper.cs",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Helpers\\DeviceHelper.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\Helpers\\DeviceHelper.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Helpers\\DeviceHelper.cs",
+              "RelativeToolTip": "ProSyncAgent\\Helpers\\DeviceHelper.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:33:58.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EventLogger.cs",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Services\\EventLogger.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\Services\\EventLogger.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Services\\EventLogger.cs",
+              "RelativeToolTip": "ProSyncAgent\\Services\\EventLogger.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwCYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:18:43.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StatusForm.cs",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\StatusForm.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\StatusForm.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\StatusForm.cs",
+              "RelativeToolTip": "ProSyncAgent\\StatusForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:48:36.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StatusForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\StatusForm.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\StatusForm.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\StatusForm.cs [Design]",
+              "RelativeToolTip": "ProSyncAgent\\StatusForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:45:09.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StatusForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\StatusForm.Designer.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\StatusForm.Designer.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\StatusForm.Designer.cs",
+              "RelativeToolTip": "ProSyncAgent\\StatusForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:56:04.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AgentEvent.cs",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Models\\AgentEvent.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\Models\\AgentEvent.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Models\\AgentEvent.cs",
+              "RelativeToolTip": "ProSyncAgent\\Models\\AgentEvent.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:17:34.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AgentEvent.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Models\\AgentEvent.cs",
+              "RelativeDocumentMoniker": "ProSyncAgent\\Models\\AgentEvent.cs",
+              "ToolTip": "C:\\Users\\jaspr\\source\\repos\\ProSyncAgent\\ProSyncAgent\\Models\\AgentEvent.cs [Design]",
+              "RelativeToolTip": "ProSyncAgent\\Models\\AgentEvent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:51:59.82Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
